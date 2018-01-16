@@ -1,7 +1,7 @@
 # SparkleSoftwareUpdateTool
 Welcome to the SparkleSoftwareUpdateTool wiki!
 
-Sparkle software update tool generate application zip and Appcast.xml files which you can deploy on your auto-upgrade server. Tool is written in swift 2.0. It also provide test web server so that you can test your auto-upgrade package locally.
+Sparkle software update tool generate application zip and Appcast.xml files which you can deploy on your auto-upgrade server. Tool is written in Swift 2.0 and upgraded to Swift 4.0 (Thanks @tyh24647 Tyler Hostager). It also provide test web server so that you can test your auto-upgrade package locally.
 
 ![Sparkle Software Update Tool screen shot](https://github.com/sainianil/SparkleSoftwareUpdateTool/blob/master/AutoUpgradeSoftwareTool.png)
 
